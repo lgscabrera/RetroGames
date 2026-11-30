@@ -1,0 +1,14 @@
+using FluentValidation;
+using RetroGames.WebApi.ApiModels;
+
+namespace RetroGames.WebApi.Validators;
+
+public class InserirGeneroRequestValidator : AbstractValidator<InserirGeneroRequestApiModel>
+{
+    public InserirGeneroRequestValidator()
+    {
+        RuleFor(x => x.Nome)
+            .NotEmpty().WithMessage("Informe o nome.")
+            .MaximumLength(50).WithMessage("O nome deve ter no máximo 50 caracteres.");
+    }
+}
