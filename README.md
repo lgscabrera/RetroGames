@@ -1,4 +1,7 @@
+
 # RetroGames
+
+Está aparecendo que foi criado a poucas horas, mas foi porque cometi um erro muito grande e eu não consegui concertar, não consegui recuperar versão anterior pois estava aparecendo um erro. Então a minha solução foi baixar a versão do github, apagar o repositório e criar outro.
 
 Aplicação acadêmica para catálogo e compra de jogos retrô. O projeto é dividido em uma API ASP.NET Core, um site React e scripts SQL para o MySQL.
 
