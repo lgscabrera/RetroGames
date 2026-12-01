@@ -57,7 +57,7 @@ export default function Layout() {
         </div>
       </nav>
 
-      <main className="container">
+      <main className="container site-main">
         <Outlet />
       </main>
       <footer className="container text-muted small py-4">

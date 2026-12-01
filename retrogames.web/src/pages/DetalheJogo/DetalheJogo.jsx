@@ -3,6 +3,7 @@ import { Link, useParams } from 'react-router-dom'
 import { jogoApi } from '../../api/servicos'
 import { obterMensagemErro } from '../../api/erros'
 import { formatarPreco } from '../../utils/formatar'
+import { obterLogoDoJogo } from '../../utils/logosJogos'
 import { Carregando, MensagemErro, EstadoVazio } from '../../components/MensagensEstado'
 import { useCarrinho } from '../../hooks/useCarrinho'
 
@@ -70,6 +71,7 @@ export default function DetalheJogo() {
   }, [id, obterJogo])
 
   const exibindoCarregamento = carregando || idCarregado !== id
+  const logo = jogo ? obterLogoDoJogo(jogo.nome) : null
 
   return (
     <div>
@@ -82,6 +84,13 @@ export default function DetalheJogo() {
 
       {!exibindoCarregamento && jogo && (
         <article>
+          {logo && (
+            <img
+              className="logo-jogo-detalhe"
+              src={logo}
+              alt={`Logo de ${jogo.nome}`}
+            />
+          )}
           <h1 className="h3">{jogo.nome}</h1>
           <p className="text-muted">
             {jogo.nomePlataforma} · {jogo.anoLancamento}
