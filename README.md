@@ -51,7 +51,6 @@ Aplicação acadêmica para catálogo e compra de jogos retrô. O projeto é div
    2. [02_dados_exemplo.sql](./database/02_dados_exemplo.sql)
    3. [05_ajustar_tamanhos_colunas.sql](./database/05_ajustar_tamanhos_colunas.sql)
    4. [06_modulo_compras.sql](./database/06_modulo_compras.sql)
-   5. [07_adicionar_blizzard.sql](./database/07_adicionar_blizzard.sql)
 
    Os scripts `03_consultas.sql` e `04_testes_integridade.sql` são opcionais. **Não execute `00_remover_tabelas.sql`** a menos que queira remover as tabelas e os dados existentes.
 

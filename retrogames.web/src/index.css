@@ -17,6 +17,19 @@ body {
   min-height: 100vh;
   margin: 0;
   background-color: #07532f;
+  background-attachment: fixed;
+}
+
+body::before {
+  position: fixed;
+  z-index: 0;
+  inset: 0;
+  background-image: url('./assets/palmeiras.png');
+  background-repeat: repeat;
+  background-size: 210px;
+  content: '';
+  opacity: 0.14;
+  pointer-events: none;
 }
 
 #root {
@@ -61,6 +74,11 @@ body {
   padding: 1.5rem;
   border-radius: 1rem;
   background-color: #f8fff9;
+  background-image:
+    linear-gradient(rgba(248, 255, 249, 0.9), rgba(248, 255, 249, 0.9)),
+    url('./assets/palmeiras.png');
+  background-repeat: no-repeat, repeat;
+  background-size: auto, 210px;
   box-shadow: 0 0.75rem 2rem rgba(0, 0, 0, 0.18);
 }
 
@@ -69,8 +87,80 @@ footer.container {
 }
 
 @media (max-width: 576px) {
+  .navbar > .container {
+    align-items: flex-start;
+  }
+
+  .navbar-brand {
+    padding-block: 0.4rem;
+  }
+
+  .navbar-collapse {
+    flex-basis: 100%;
+    padding: 0.5rem 0 0.25rem;
+  }
+
+  .navbar-nav .nav-link {
+    padding-block: 0.6rem;
+    text-align: left;
+  }
+
+  .navbar-acoes {
+    align-items: flex-start !important;
+    flex-direction: column;
+    gap: 0.75rem !important;
+    padding-top: 0.5rem;
+  }
+
+  .navbar-acoes > a:not(.btn) {
+    padding-block: 0.25rem;
+  }
+
   .site-main {
-    padding: 1rem;
+    width: calc(100% - 1rem);
+    margin-bottom: 0.5rem;
+    padding: 1rem 0.75rem;
     border-radius: 0.75rem;
+    overflow-wrap: anywhere;
+  }
+
+  .site-main .row {
+    --bs-gutter-x: 0.75rem;
+  }
+
+  .logo-jogo-card {
+    height: 110px;
+  }
+
+  .logo-jogo-detalhe {
+    max-height: 240px;
+    margin-bottom: 1rem;
+    padding: 0.75rem;
+  }
+
+  .site-main .table-responsive {
+    margin-inline: -0.25rem;
+  }
+
+  .site-main .table {
+    min-width: 560px;
+    font-size: 0.875rem;
+  }
+
+  .site-main .table td,
+  .site-main .table th {
+    padding: 0.5rem;
+  }
+
+  .site-main .btn {
+    min-height: 2.5rem;
+  }
+
+  .site-main .table .btn {
+    min-height: 2rem;
+  }
+
+  footer.container {
+    padding-inline: 1rem;
   }
 }
